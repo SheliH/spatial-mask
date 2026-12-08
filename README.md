@@ -2,7 +2,7 @@
 
 Code for the paper:
 
-> S. Hendel, B. Rafaely, and D. Kolossa, **"Mask-Based Speech Enhancement for Spatial Audio: Effects of Signal Representation and Channel-Specific Masking,"** submitted to *IEEE Transactions on Audio, Speech and Language Processing*.
+> S. Hendel, B. Rafaely, and D. Kolossa, **"Mask-Based Speech Enhancement for Spatial Audio: Effects of Signal Representation and Channel-Specific Masking,"** arXiv:2611.32910, 2026. [[arXiv]](https://arxiv.org/abs/2611.32910)
 
 The code compares time-frequency masking in three signal representations of a spatial audio scene:
 
@@ -23,7 +23,7 @@ generate_data.py  →  ANN-LSTM.py  →  simulation.py
 | File | Purpose |
 |---|---|
 | `generate_data.py` | Simulates reverberant rooms with [shroom](https://github.com/Yhonatangayer/shroom) and writes `.mat` datasets in the Ambisonics and/or microphone domain |
-| `ANN-LSTM.py` | Trains the mask estimator (`FT_JNF`, a 2-layer bidirectional LSTM that outputs a complex T-F mask) |
+| `ANN-LSTM.py` | Trains the mask estimator: an FT-JNF network [1] (2-layer bidirectional LSTM that outputs a complex T-F mask), trained with an SDR loss instead of SI-SDR to keep the scale consistent across channels |
 | `simulation.py` | Evaluates a trained network, the ideal ratio mask (IRM) or no mask, and reports SI-SDR, PESQ, DBSTOI, DRR, ILD and ITD |
 | `compute_ild.py`, `compute_itd.py`, `dbstoi.py` | Binaural metric helpers used by `simulation.py` |
 | `exp.py`, `test.py` | Small standalone experiments / sanity checks |
@@ -112,16 +112,21 @@ Results are written as JSON (`--results_file`). Use `--save_audio_exp 1` to also
 If you use this code, please cite:
 
 ```bibtex
-@article{hendel2026spatialmask,
-  author  = {Hendel, Sheli and Rafaely, Boaz and Kolossa, Dorothea},
-  title   = {Mask-Based Speech Enhancement for Spatial Audio: Effects of Signal
-             Representation and Channel-Specific Masking},
-  journal = {IEEE Transactions on Audio, Speech and Language Processing},
-  note    = {submitted},
-  year    = {2026}
+@misc{hendel2026spatialmask,
+  author        = {Hendel, Sheli and Rafaely, Boaz and Kolossa, Dorothea},
+  title         = {Mask-Based Speech Enhancement for Spatial Audio: Effects of Signal
+                   Representation and Channel-Specific Masking},
+  year          = {2026},
+  eprint        = {2611.32910},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2611.32910}
 }
 ```
 
 ## Acknowledgments
 
 This work was funded by the Deutsche Forschungsgemeinschaft (DFG, German Research Foundation), project number KO3434/9-1. Room simulation uses the [shroom](https://github.com/Yhonatangayer/shroom) library. The DBSTOI implementation follows Andersen et al., *IEEE/ACM TASLP*, 2016.
+
+## References
+
+[1] K. Tesch and T. Gerkmann, "Insights into deep non-linear filters for improved multi-channel speech enhancement," *IEEE/ACM Transactions on Audio, Speech, and Language Processing*, vol. 31, pp. 563–575, 2023.
