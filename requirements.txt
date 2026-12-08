@@ -1,0 +1,18 @@
+# Core ML
+torch
+tensorboard
+
+# Signal processing / audio
+numpy
+scipy
+matplotlib
+
+# Speech metrics
+pesq
+pystoi
+
+# Room simulation (provides shroom and shroom_dev)
+pyshroom[dev]
+
+# Dev / debugging
+ipdb
