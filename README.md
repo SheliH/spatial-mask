@@ -138,3 +138,7 @@ This work was funded by the Deutsche Forschungsgemeinschaft (DFG, German Researc
 [3] S. Hendel, B. Rafaely, and D. Kolossa, "Mask-Based Speech Enhancement for Spatial Audio: A Comparison of Ambisonics, Beamforming, and Microphone Channels," in *Proc. 19th International Workshop on Acoustic Signal Enhancement (IWAENC)*, 2026, pp. 1–5. [[DOI]](https://doi.org/10.1109/IWAENC71538.2026.11798073)
 
 [4] M. Lugasi and B. Rafaely, "Speech enhancement using masking for binaural reproduction of Ambisonics signals," *IEEE/ACM Transactions on Audio, Speech, and Language Processing*, vol. 28, pp. 1767–1777, 2020.
+
+## License
+
+This code is released under the [MIT License](LICENSE).
