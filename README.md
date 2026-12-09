@@ -4,6 +4,8 @@ Code for the paper:
 
 > S. Hendel, B. Rafaely, and D. Kolossa, **"Mask-Based Speech Enhancement for Spatial Audio: Effects of Signal Representation and Channel-Specific Masking,"** arXiv:2611.32910, 2026. [[arXiv]](https://arxiv.org/abs/2611.32910)
 
+This work extends our earlier conference paper [3] and builds on Ambisonics-domain masking for binaural reproduction [4].
+
 The code compares time-frequency masking in three signal representations of a spatial audio scene:
 
 - **Microphone domain**: signals from a rigid spherical microphone array
@@ -125,8 +127,14 @@ If you use this code, please cite:
 
 ## Acknowledgments
 
-This work was funded by the Deutsche Forschungsgemeinschaft (DFG, German Research Foundation), project number KO3434/9-1. Room simulation uses the [shroom](https://github.com/Yhonatangayer/shroom) library. The DBSTOI implementation follows Andersen et al., *IEEE/ACM TASLP*, 2016.
+This work was funded by the Deutsche Forschungsgemeinschaft (DFG, German Research Foundation), project number KO3434/9-1. Room simulation uses the [shroom](https://github.com/Yhonatangayer/shroom) library [2]. The DBSTOI implementation follows Andersen et al., *IEEE/ACM TASLP*, 2016.
 
 ## References
 
 [1] K. Tesch and T. Gerkmann, "Insights into deep non-linear filters for improved multi-channel speech enhancement," *IEEE/ACM Transactions on Audio, Speech, and Language Processing*, vol. 31, pp. 563–575, 2023.
+
+[2] Y. Gayer, "SHroom: A Python Framework for Ambisonics Room Acoustics Simulation and Binaural Rendering," arXiv:2603.27342, 2026. [[arXiv]](https://arxiv.org/abs/2603.27342)
+
+[3] S. Hendel, B. Rafaely, and D. Kolossa, "Mask-Based Speech Enhancement for Spatial Audio: A Comparison of Ambisonics, Beamforming, and Microphone Channels," in *Proc. 19th International Workshop on Acoustic Signal Enhancement (IWAENC)*, 2026, pp. 1–5. [[DOI]](https://doi.org/10.1109/IWAENC71538.2026.11798073)
+
+[4] M. Lugasi and B. Rafaely, "Speech enhancement using masking for binaural reproduction of Ambisonics signals," *IEEE/ACM Transactions on Audio, Speech, and Language Processing*, vol. 28, pp. 1767–1777, 2020.
