@@ -33,3 +33,6 @@ database/
 # Claude Code files (local only)
 .claude/
 CLAUDE.md
+
+# Local reference copy of shroom examples (the library itself is installed via pip)
+shroom/
